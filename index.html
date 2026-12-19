@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRM для учебного центра «ШАГ» — коммерческое предложение</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zm11-2h1"/></symbol>
+    <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v2m0-17a4 4 0 0 1 0 8m2 3q4 1 4 6"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4M8 15h2m4 0h2"/></symbol>
+    <symbol id="bell" viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0c0 5 2 5 2 7H3c0-2 2-2 2-7m5 10q2 2 4 0"/></symbol>
+    <symbol id="wallet" viewBox="0 0 24 24"><path d="M19 8V3L5 6q-2 .5-2 3v9q0 3 3 3h15V8H5m16 4h-5a2 2 0 0 0 0 4h5"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M4 20v-6m8 6V4m8 16V9"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+  </svg>
+  <main>
+    <div class="sheet">
+      <header>
+        <div class="brand"><i aria-hidden="true"></i>ШАГ</div>
+        <span class="doc">Коммерческое предложение</span>
+        <nav aria-label="Разделы предложения">
+          <a href="#features">Возможности</a>
+          <a href="#price">Смета</a>
+          <a href="#launch">Этапы</a>
+        </nav>
+        <button id="print-pdf" hidden><svg><use href="#print"/></svg>Печать / PDF</button>
+      </header>
+
+      <section class="hero">
+        <div>
+          <div class="eyebrow">CRM для учебного центра «ШАГ»</div>
+          <h1>Весь центр<br><em>в одной системе</em></h1>
+          <p>С телефона или компьютера вы увидите, какие занятия сегодня, кто уже оплатил обучение и кому пора продлить абонемент.</p>
+          <div class="terms">
+            <a href="#price"><strong>25 000 ₽</strong>Стоимость разработки <svg><use href="#arrow"/></svg></a>
+            <a href="#launch"><strong>До 30 дней</strong>Возможен ранний запуск</a>
+          </div>
+        </div>
+        <figure>
+          <div class="stage">
+            <svg class="orbit" viewBox="0 0 500 420" aria-hidden="true">
+              <ellipse cx="250" cy="210" rx="310" ry="124" transform="rotate(-35 250 210)"/>
+              <ellipse cx="250" cy="210" rx="328" ry="140" transform="rotate(-35 250 210)"/>
+            </svg>
+            <div class="panel">
+              <div class="panel-top"><span>Обзор недели</span><small>12–18 октября</small></div>
+              <div class="switch" aria-label="Показатель за неделю" role="group">
+                <button aria-pressed="true" data-view="lessons">Занятия</button>
+                <button aria-pressed="false" data-view="payments">Оплаты</button>
+              </div>
+              <strong id="metric" aria-live="polite">42 занятия</strong>
+              <div class="bars" aria-hidden="true">
+                <span style="--height:60%">Пн</span><span style="--height:80%">Вт</span>
+                <span style="--height:50%">Ср</span><span class="peak" style="--height:100%">Чт</span>
+                <span style="--height:70%">Пт</span><span style="--height:40%">Сб</span>
+                <span style="--height:20%">Вс</span>
+              </div>
+            </div>
+            <div class="notice"><svg><use href="#bell"/></svg><div><b>3 абонемента</b>заканчиваются на неделе</div></div>
+            <div class="burst" aria-hidden="true">✳</div>
+          </div>
+          <figcaption>Пример экрана руководителя · Данные условные</figcaption>
+        </figure>
+      </section>
+
+      <section class="change">
+        <h2>Одна запись вместо двух</h2>
+        <div class="comparison">
+          <article>
+            <h3>Сейчас</h3>
+            <p>Оплату записывают в кассовый журнал, срок абонемента — в отдельную тетрадь. В конце месяца суммы ещё раз вносят в Excel.</p>
+          </article>
+          <article>
+            <h3>С CRM</h3>
+            <p>Администратор вносит оплату один раз. Сумма сразу видна в карточке ученика и в итогах месяца. Сроки продления собраны в одном списке.</p>
+          </article>
+          <div class="bridge"><svg><use href="#arrow"/></svg></div>
+        </div>
+      </section>
+
+      <section class="example">
+        <div>
+          <h2>Один ученик, несколько направлений</h2>
+          <p>Если ребёнок ходит на продлёнку и арабский язык, у него одна карточка. По каждому направлению видны свои оплаты и срок абонемента.</p>
+        </div>
+        <div class="student">
+          <div><span class="avatar">А</span>Амина, 3 класс <small>Пример</small></div>
+          <div>Продлёнка <b>до 31 октября</b></div>
+          <div>Арабский язык <b>до 18 октября</b></div>
+        </div>
+      </section>
+      <p class="directions">Так же можно вести репетиторство, дошкольную подготовку, раннее и духовное развитие, языковые курсы, подготовку к ОГЭ и ЕГЭ.</p>
+    </div>
+
+    <div class="sheet">
+      <section id="features">
+        <h2>Что будет в CRM</h2>
+        <div class="bento">
+          <article class="people">
+            <svg><use href="#users"/></svg>
+            <h3>Ученики и родители</h3>
+            <p>По имени ребёнка найдёте контакты семьи, его группы и историю оплат.</p>
+            <div class="family"><b>Мама</b><i></i><span>Амина</span><span>Мурад</span></div>
+          </article>
+          <article class="groups">
+            <svg><use href="#book"/></svg>
+            <h3>Группы и педагоги</h3>
+            <p>Видно, кто ведёт занятие и кого ждут в группе или на индивидуальном уроке.</p>
+            <div class="lesson"><b>Подготовка к школе</b>Пн · Ср · Пт</div>
+          </article>
+          <article class="journal">
+            <svg><use href="#calendar"/></svg>
+            <h3>Расписание и посещаемость</h3>
+            <p>Один из вариантов — педагог открывает занятие на телефоне и отмечает, кто пришёл.</p>
+            <div class="clarify">Кто и как будет отмечать посещения, согласуем с вами до разработки журнала.</div>
+          </article>
+          <article class="renewal">
+            <svg><use href="#bell"/></svg>
+            <h3>Абонементы</h3>
+            <p>Администратор заранее увидит, кому из родителей пора напомнить о продлении.</p>
+            <div class="duration"><span>1 октября</span><span>31 октября</span></div>
+          </article>
+          <article class="cash">
+            <svg><use href="#wallet"/></svg>
+            <h3>Оплаты и расходы</h3>
+            <p>Каждый платёж связан с учеником и предметом. В расходах отдельно видны выплаты педагогам.</p>
+            <div class="entries"><span>+ Оплата</span><span>− Расход</span></div>
+          </article>
+          <article class="report">
+            <svg><use href="#chart"/></svg>
+            <h3>Итоги месяца</h3>
+            <p>Сразу видно, сколько денег поступило, сколько потратили и какова разница. Сводку можно открыть в Excel.</p>
+            <svg class="spark" viewBox="0 0 240 40" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M2 36Q20 35 35 22T70 19T108 17T150 12T196 15T238 3"/>
+            </svg>
+          </article>
+        </div>
+      </section>
+
+      <section id="price">
+        <h2>Стоимость разработки</h2>
+        <div class="quote">
+          <div class="total">
+            <span>Весь первый этап</span>
+            <strong>25 000 ₽</strong>
+            <p>От настройки журнала до запуска на компьютере и телефоне.</p>
+          </div>
+          <dl>
+            <div><dt>База учеников, родителей и педагогов</dt><dd>4 000 ₽</dd></div>
+            <div><dt>Группы, расписание и посещаемость</dt><dd>6 000 ₽</dd></div>
+            <div><dt>Абонементы и учёт оплат</dt><dd>5 000 ₽</dd></div>
+            <div><dt>Расходы, сводка и выгрузка для Excel</dt><dd>5 000 ₽</dd></div>
+            <div><dt>Права доступа, мобильная версия, резервная копия и запуск</dt><dd>5 000 ₽</dd></div>
+          </dl>
+        </div>
+        <p class="fine">Размещение CRM на сервере оплачивается отдельно. Если потребуется перенести архив из тетрадей и Excel, заранее согласуем объём и стоимость.</p>
+      </section>
+    </div>
+
+    <div class="sheet">
+      <section id="launch">
+        <h2>Разработка займёт <em>до 30 дней</em></h2>
+        <p>Если проверим всё раньше, начнём работать в CRM досрочно.</p>
+        <ol class="timeline">
+          <li><b>Дни 1–5</b>Разберём ваши журналы и согласуем вид карточек.</li>
+          <li><b>Дни 6–15</b>Настроим группы, расписание и отметки посещений.</li>
+          <li><b>Дни 16–23</b>Добавим абонементы, оплаты, расходы и отчёты.</li>
+          <li><b>Дни 24–30</b>Сверим суммы с Excel на примере одной группы и запустим CRM.</li>
+        </ol>
+      </section>
+
+      <section class="later">
+        <h2>Что можно добавить позже</h2>
+        <p>Эти функции и сайт можно заказать отдельно после запуска CRM.</p>
+        <div class="options">
+          <article><h3>Для руководителя</h3>
+            <ul><li>Расчёт зарплат по вашим ставкам</li><li>Список должников с суммами</li><li>ИИ-помощник для вопросов по отчётам</li></ul>
+          </article>
+          <article><h3>Для администратора</h3>
+            <ul><li>Запись на пробные занятия</li><li>Перерасчёт пропусков по правилам центра</li></ul>
+          </article>
+          <article><h3>Для родителей</h3>
+            <ul><li>Напоминания об оплате</li><li>Личный кабинет с расписанием и остатком занятий</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="site">
+        <div>
+          <div class="eyebrow">Следующий этап · Сайт «ШАГа»</div>
+          <h2>От знакомства с центром до первого занятия</h2>
+          <p>Родители выберут направление на сайте и оставят телефон. Заявка сразу появится в CRM. Администратору останется связаться с семьёй и подобрать время.</p>
+        </div>
+        <div class="flow">
+          <div><svg><use href="#globe"/></svg>Выбор курса на сайте</div>
+          <svg><use href="#arrow"/></svg>
+          <div><svg><use href="#users"/></svg>Заявка в CRM</div>
+          <svg><use href="#arrow"/></svg>
+          <div><svg><use href="#check"/></svg>Запись на занятие</div>
+        </div>
+      </section>
+      <footer><b>Для старта</b><p>Достаточно показать образец журнала и таблицы Excel без личных данных. Вместе выберем первую группу и уточним, как удобнее отмечать посещения.</p></footer>
+    </div>
+  </main>
+</body>
+</html>
